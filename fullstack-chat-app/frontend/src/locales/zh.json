@@ -1,0 +1,96 @@
+{
+  "app": {
+    "brand": "Chatty"
+  },
+  "nav": {
+    "settings": "设置",
+    "profile": "个人资料",
+    "logout": "退出登录"
+  },
+  "language": {
+    "label": "语言",
+    "en": "English",
+    "zh": "中文"
+  },
+  "settings": {
+    "theme": "主题",
+    "themeHint": "为聊天界面选择一个主题",
+    "preview": "预览",
+    "previewOnline": "在线",
+    "previewPlaceholder": "输入消息…",
+    "previewReadonly": "此为预览",
+    "previewMsg1": "嘿，最近怎么样？",
+    "previewMsg2": "挺好的！正在开发一些新功能。",
+    "previewTime": "12:00",
+    "previewName": "张三"
+  },
+  "chat": {
+    "online": "在线",
+    "offline": "离线",
+    "messagePlaceholder": "输入消息…",
+    "imageOnly": "请选择图片文件",
+    "welcomeTitle": "欢迎使用 Chatty！",
+    "welcomeSubtitle": "在侧边栏选择一个会话开始聊天"
+  },
+  "sidebar": {
+    "contacts": "联系人",
+    "showOnlineOnly": "仅显示在线",
+    "onlineCount": "（{{count}} 人在线）",
+    "noOnlineUsers": "没有在线用户"
+  },
+  "login": {
+    "title": "欢迎回来",
+    "subtitle": "登录你的账号",
+    "email": "邮箱",
+    "password": "密码",
+    "signIn": "登录",
+    "loading": "加载中…",
+    "noAccount": "还没有账号？",
+    "createAccount": "注册账号",
+    "patternTitle": "欢迎回来！",
+    "patternSubtitle": "登录后继续聊天，查看最新消息。"
+  },
+  "signup": {
+    "title": "创建账号",
+    "subtitle": "免费注册，立即开始",
+    "fullName": "姓名",
+    "email": "邮箱",
+    "password": "密码",
+    "submit": "创建账号",
+    "loading": "加载中…",
+    "hasAccount": "已有账号？",
+    "signIn": "登录",
+    "patternTitle": "加入社区",
+    "patternSubtitle": "与朋友联系，分享瞬间，与重要的人保持联络。",
+    "placeholderName": "张三"
+  },
+  "profile": {
+    "title": "个人资料",
+    "subtitle": "你的资料信息",
+    "uploading": "上传中…",
+    "photoHint": "点击相机图标更换头像",
+    "fullName": "姓名",
+    "email": "邮箱",
+    "accountInfo": "账号信息",
+    "memberSince": "注册时间",
+    "accountStatus": "账号状态",
+    "active": "正常"
+  },
+  "validation": {
+    "fullNameRequired": "请填写姓名",
+    "emailRequired": "请填写邮箱",
+    "emailInvalid": "邮箱格式不正确",
+    "passwordRequired": "请填写密码",
+    "passwordMin": "密码至少 6 位"
+  },
+  "toast": {
+    "accountCreated": "账号创建成功",
+    "loggedIn": "登录成功",
+    "loggedOut": "已退出登录",
+    "profileUpdated": "资料已更新"
+  },
+  "placeholders": {
+    "email": "you@example.com",
+    "passwordDots": "••••••••"
+  }
+}

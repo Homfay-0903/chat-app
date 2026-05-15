@@ -1,0 +1,96 @@
+{
+  "app": {
+    "brand": "Chatty"
+  },
+  "nav": {
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "zh": "中文"
+  },
+  "settings": {
+    "theme": "Theme",
+    "themeHint": "Choose a theme for your chat interface",
+    "preview": "Preview",
+    "previewOnline": "Online",
+    "previewPlaceholder": "Type a message...",
+    "previewReadonly": "This is a preview",
+    "previewMsg1": "Hey! How's it going?",
+    "previewMsg2": "I'm doing great! Just working on some new features.",
+    "previewTime": "12:00 PM",
+    "previewName": "John Doe"
+  },
+  "chat": {
+    "online": "Online",
+    "offline": "Offline",
+    "messagePlaceholder": "Type a message...",
+    "imageOnly": "Please select an image file",
+    "welcomeTitle": "Welcome to Chatty!",
+    "welcomeSubtitle": "Select a conversation from the sidebar to start chatting"
+  },
+  "sidebar": {
+    "contacts": "Contacts",
+    "showOnlineOnly": "Show online only",
+    "onlineCount": "({{count}} online)",
+    "noOnlineUsers": "No online users"
+  },
+  "login": {
+    "title": "Welcome Back",
+    "subtitle": "Sign in to your account",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "loading": "Loading...",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Create account",
+    "patternTitle": "Welcome back!",
+    "patternSubtitle": "Sign in to continue your conversations and catch up with your messages."
+  },
+  "signup": {
+    "title": "Create Account",
+    "subtitle": "Get started with your free account",
+    "fullName": "Full Name",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Create Account",
+    "loading": "Loading...",
+    "hasAccount": "Already have an account?",
+    "signIn": "Sign in",
+    "patternTitle": "Join our community",
+    "patternSubtitle": "Connect with friends, share moments, and stay in touch with your loved ones.",
+    "placeholderName": "John Doe"
+  },
+  "profile": {
+    "title": "Profile",
+    "subtitle": "Your profile information",
+    "uploading": "Uploading...",
+    "photoHint": "Click the camera icon to update your photo",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "accountInfo": "Account Information",
+    "memberSince": "Member Since",
+    "accountStatus": "Account Status",
+    "active": "Active"
+  },
+  "validation": {
+    "fullNameRequired": "Full name is required",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email format",
+    "passwordRequired": "Password is required",
+    "passwordMin": "Password must be at least 6 characters"
+  },
+  "toast": {
+    "accountCreated": "Account created successfully",
+    "loggedIn": "Logged in successfully",
+    "loggedOut": "Logged out successfully",
+    "profileUpdated": "Profile updated successfully"
+  },
+  "placeholders": {
+    "email": "you@example.com",
+    "passwordDots": "••••••••"
+  }
+}
